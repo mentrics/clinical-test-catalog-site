@@ -4,7 +4,7 @@
 
 **Who it's for:** Adults · **How it's given:** Self-report
 
-**Length:** 14 items · **Scores from 0 to 51
+**Length:** 14 items · **Scores from 0 to 85
 
 ## What this test is
 
@@ -16,7 +16,7 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## How it's scored
 
-**Method:** sum. SDI-2: 14 items, 2 subscales — Dyadic Desire (items involving partner-directed desire, 10 items, 0-8 scale range per item) and Solitary Desire (4 items). Subscale scores = sums; total (0-51 or higher depending on variant — VERIFY against the specific scoring sheet). Validation (Spector, Carey & Speroff 1996): alphas Dyadic .91, Solitary .86. **Audit note (consolidate.md): Rilev uses SDI-2 — the AGENTS.md version-ambiguity list flags this. Multiple SDI-2 item sets/scoring sheets exist in the literature.**
+**Method:** sum. SDI-2: 14 items. Dyadic items 1-9; solitary items 10-13; item 14 (comfortable duration without sexual activity) loads on neither dimension. Original paper's summary scores: Dyadic = items 1-8 (0-62), Solitary = items 10-12 (0-23); items 9 and 13 were dropped as comparative rather than quantitative desire. Later variants sum 1-9 (0-70) and 10-13 (0-31); all-14 total max 109. Record which key is used. Reported alphas: Dyadic .86, Solitary .96.
 
 ### Subscales
 
@@ -29,17 +29,19 @@ There is **no official cutoff** — this instrument produces a continuous score 
 
 ## Usage & licensing
 
-**Permission** — Copyright (Spector, Carey & Speroff 1996). Available for research use with agreement from the authors; item text not freely reproducible.
+**Permission** — Copyright (Spector, Carey & Steinberg 1996). Available for research use with agreement from the authors; item text not freely reproducible.
 
 ## Source
 
-Spector, I. P., Carey, M. P., & Speroff, L. (1996). A study of the sexual desire inventory in college students. Journal of Sex & Marital Therapy, 22(4), 255-264. · [DOI](https://doi.org/10.1080/00926239608414656)
+Spector, I. P., Carey, M. P., & Steinberg, L. (1996). The sexual desire inventory: Development, factor structure, and evidence of reliability. Journal of Sex & Marital Therapy, 22(3), 175-190. · [DOI](https://doi.org/10.1080/00926239608414655)
 
 
-Scoring rules from: Spector et al. (1996), scoring sheet + psychometrics
+Scoring rules from: Spector, Carey & Steinberg (1996), Appendix + summary-score rules
 
 
-> **Note:** Version-ambiguity flag (AGENTS.md): confirm which SDI-2 item set/scoring sheet. Runner not enabled.
+> **Note:** Version confirmed: SDI-2 (14 items, Spector et al. 1996). The earlier SDI-1 is not this form. Original citation author list: Spector, Carey & Steinberg (not Speroff).
+
+> **Version:** Version resolved: SDI-2 (14-item revision, Spector et al. 1996). Subscales: dyadic items 1-9, solitary items 10-13; item 14 is a separate discomfort/duration item.
 
 ---
 

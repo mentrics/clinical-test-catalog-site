@@ -32,10 +32,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Selzer, M. L. (1975). The Michigan Alcoholism Screening Test: The quest for a new diagnostic instrument. American Journal of Psychiatry, 132(12), 1273-1278. · [DOI](https://doi.org/10.1176/ajp.132.12.1273)
+Selzer, M. L. (1975). The Michigan Alcoholism Screening Test: The quest for a new diagnostic instrument. American Journal of Psychiatry, 132(12), 1273-1278. · [DOI](https://doi.org/10.1176/ajp.127.12.1653)
 
 
 Scoring rules from: Selzer (1975), cutoffs
+
+
+> **Note:** Verified 2026-12-11 (paper-search): MAST: Selzer (1971), American Journal of Psychiatry 127(12):1653-1658.
 
 ---
 

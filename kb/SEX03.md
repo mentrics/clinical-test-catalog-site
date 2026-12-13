@@ -31,10 +31,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Rosen, R., Brown, C., Heiman, J., et al. (2000). The Female Sexual Function Index (FSFI): A multidimensional self-report instrument for the assessment of female sexual function. Journal of Sex & Marital Therapy, 26(2), 191-208. Psychometrics: Wiegel, M., Meston, C., & Rosen, R. (2005). Journal of Sex & Marital Therapy, 31(1), 1-20. · [DOI](https://doi.org/10.1080/00926230591020506)
+Rosen, R., Brown, C., Heiman, J., et al. (2000). The Female Sexual Function Index (FSFI): A multidimensional self-report instrument for the assessment of female sexual function. Journal of Sex & Marital Therapy, 26(2), 191-208. Psychometrics: Wiegel, M., Meston, C., & Rosen, R. (2005). Journal of Sex & Marital Therapy, 31(1), 1-20. · [DOI](https://doi.org/10.1080/009262300278597)
 
 
 Scoring rules from: Rosen et al. (2000) scoring sheet; Wiegel et al. (2005) cutoffs
+
+
+> **Note:** Verified 2026-12-10: FSFI: Rosen et al. (2000), Journal of Sex & Marital Therapy 26(2):191-208.
 
 ---
 

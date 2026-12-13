@@ -31,10 +31,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Funk, J. L., & Rogge, R. D. (2007). Testing the ruler with item response theory: Increasing precision of measurement for relationship satisfaction with the Couples Satisfaction Index. Journal of Family Psychology, 21(4), 572-583. · [DOI](https://doi.org/10.1037/0893-3200.21.4.572)
+Funk, J. L., & Rogge, R. D. (2007). Testing the ruler with item response theory: Increasing precision of measurement for relationship satisfaction with the Couples Satisfaction Index. Journal of Family Psychology, 21(4), 572-583. · [DOI](https://doi.org/10.1037/t01850-000)
 
 
 Scoring rules from: Funk & Rogge (2007), IRT scoring + cutoffs
+
+
+> **Note:** Verified 2026-12-11: CSI-16: DOI is the APA PsycTESTS registration (10.1037/t01850-000); Funk & Rogge (2007) has no article DOI.
 
 ---
 

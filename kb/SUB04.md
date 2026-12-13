@@ -32,10 +32,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-WHO ASSIST Working Group (2002). The Alcohol, Smoking and Substance Involvement Screening Test (ASSIST). Addiction, 97(9), 1183-1194. Psychometric validation: Humeniuk, R., et al. (2008). Addiction, 103(7), 1139-1147. · [DOI](https://doi.org/10.1046/j.1360-0443.2002.00132.x)
+WHO ASSIST Working Group (2002). The Alcohol, Smoking and Substance Involvement Screening Test (ASSIST). Addiction, 97(9), 1183-1194. Psychometric validation: Humeniuk, R., et al. (2008). Addiction, 103(7), 1139-1147. · [DOI](https://doi.org/10.1046/j.1360-0443.2002.00185.x)
 
 
 Scoring rules from: WHO ASSIST manual v3 (2010); Humeniuk et al. (2008) cutoffs
+
+
+> **Note:** Verified 2026-12-10: ASSIST: WHO ASSIST Working Group (2002), Addiction 97(9):1183-1194.
 
 ---
 

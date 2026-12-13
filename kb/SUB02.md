@@ -36,6 +36,9 @@ Bush, K., Kivlahan, D. R., McDonell, M. B., Fihn, S. D., & Bradley, K. A. (1998)
 
 Scoring rules from: Bush et al. (1998), sex-specific cutoff derivation
 
+
+> **Note:** Verified 2026-12-10: AUDIT-C: Bush et al. (1998), Archives of Internal Medicine 158(16):1789-1795.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

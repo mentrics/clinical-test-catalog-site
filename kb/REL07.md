@@ -43,6 +43,9 @@ Straus, M. A., Hamby, S. L., Boney-McCoy, S., & Honey, D. B. (1996). The Revised
 
 Scoring rules from: Straus et al. (1996), scoring guide
 
+
+> **Note:** Verified 2026-12-11: CTS2: Straus et al. (1996), Journal of Family Issues 17(3):283-316.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

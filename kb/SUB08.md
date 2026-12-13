@@ -37,6 +37,9 @@ Heatherton, T. F., Kozlowski, L. T., Frecker, R. C., & Fagerström, K. O. (1991)
 
 Scoring rules from: Heatherton et al. (1991); Borrelli et al. (2010) HSI validation
 
+
+> **Note:** Verified 2026-12-11: HSI: 2-item Heaviness of Smoking Index, a subset of the FTND (Heatherton et al. 1991, British Journal of Addiction 86(9):1119-1127).
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

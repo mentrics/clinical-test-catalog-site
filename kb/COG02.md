@@ -37,6 +37,9 @@ Folstein, M. F., Folstein, S. E., & McHugh, P. R. (1975). 'Mini-Mental State': A
 
 Scoring rules from: Folstein et al. (1975); Crum et al. (1993) education-adjusted norms
 
+
+> **Note:** Verified 2026-12-10: MMSE: Folstein, Folstein & McHugh (1975), Journal of Psychiatric Research 12(3):189-198. Previous JAMA DOI was wrong.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

@@ -36,6 +36,9 @@ Nasreddine, Z. S., Phillips, N. A., Bédirian, V., et al. (2005). The Montreal C
 
 Scoring rules from: Nasreddine et al. (2005); mocatest.org scoring sheets + norms
 
+
+> **Note:** Verified 2026-12-10: primary MoCA source confirmed (Nasreddine et al. 2005).
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

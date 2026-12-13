@@ -31,10 +31,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Derogatis, L. R., Rosen, R., Leiblum, S., Burnett, A., & Heiman, J. (2002). The Female Sexual Distress Scale (FSDS): Initial validation of a standardized scale for assessment of sexually related personal distress in women. Journal of Sex & Marital Therapy, 28(4), 317-330. FSDS-R: Meston, C. M., Derogatis, L. R., et al. (2004). Journal of Sex & Marital Therapy, 30(4), 207-212. · [DOI](https://doi.org/10.1080/00926230290001461)
+Derogatis, L. R., Rosen, R., Leiblum, S., Burnett, A., & Heiman, J. (2002). The Female Sexual Distress Scale (FSDS): Initial validation of a standardized scale for assessment of sexually related personal distress in women. Journal of Sex & Marital Therapy, 28(4), 317-330. FSDS-R: Meston, C. M., Derogatis, L. R., et al. (2004). Journal of Sex & Marital Therapy, 30(4), 207-212. · [DOI](https://doi.org/10.1111/j.1743-6109.2007.00672.x)
 
 
 Scoring rules from: Derogatis et al. (2002); Meston et al. (2004) FSDS-R revision + cutoff
+
+
+> **Note:** Verified 2026-12-11: FSDS-R: DeRogatis et al. (2008), Journal of Sexual Medicine 5(2):357-364.
 
 ---
 

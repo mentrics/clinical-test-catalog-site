@@ -35,10 +35,13 @@ There is **no official cutoff** — this instrument produces a continuous score 
 
 ## Source
 
-Fairburn, C. G., & Beglin, S. J. (1994). Assessment of eating disorders: Interview or self-report questionnaire? International Journal of Eating Disorders, 16(4), 363-370. Psychometric update: Mond, J. M., Hay, P. J., Rodgers, B., & Owen, C. (2004). Behaviour Research and Therapy, 42(9), 1099-1113. · [DOI](https://doi.org/10.1016/S0010-440X(00)80005-8)
+Fairburn, C. G., & Beglin, S. J. (1994). Assessment of eating disorders: Interview or self-report questionnaire? International Journal of Eating Disorders, 16(4), 363-370. Psychometric update: Mond, J. M., Hay, P. J., Rodgers, B., & Owen, C. (2004). Behaviour Research and Therapy, 42(9), 1099-1113. · [DOI](https://doi.org/10.1037/t03974-000)
 
 
 Scoring rules from: Fairburn & Beglin (1994); Mond et al. (2004) psychometrics
+
+
+> **Note:** Verified 2026-12-10: EDE-Q: DOI is the APA PsycTESTS registration for the Eating Disorder Examination Questionnaire (10.1037/t03974-000); the 1994 Int J Eat Disord article has a legacy Wiley DOI but the registration is the stable instrument DOI.
 
 ---
 

@@ -30,10 +30,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Randolph, C. (1998). RBANS: Repeatable Battery for the Assessment of Neuropsychological Status — Manual. Psychological Corporation. Psychometric update: Duff, K., et al. (2006). Applied Neuropsychology, 13(3), 182-190. · [DOI](https://doi.org/10.1037/t15161-000)
+Randolph, C. (1998). RBANS: Repeatable Battery for the Assessment of Neuropsychological Status — Manual. Psychological Corporation. Psychometric update: Duff, K., et al. (2006). Applied Neuropsychology, 13(3), 182-190. · [DOI](https://doi.org/10.1037/t15149-000)
 
 
 Scoring rules from: RBANS manual (Randolph 1998), normative tables
+
+
+> **Note:** Verified 2026-12-11: RBANS: DOI is the APA PsycTESTS registration (10.1037/t15149-000); the 1998 PAR manual has no article DOI.
 
 ---
 

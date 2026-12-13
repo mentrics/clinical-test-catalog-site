@@ -38,6 +38,9 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 
 Scoring rules from: Fraley et al. (2000), Table 1 keying
 
+
+> **Note:** Verified 2026-12-10: ECR-R: Fraley, Waller & Brennan (2000), Journal of Personality and Social Psychology 78(2):350-365.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

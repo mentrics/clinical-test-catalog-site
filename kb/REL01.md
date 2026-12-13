@@ -33,6 +33,9 @@ Bartholomew, K., & Horowitz, L. M. (1991). Attachment styles among young adults:
 
 Scoring rules from: Bartholomew & Horowitz (1991), prototype descriptions + scoring
 
+
+> **Note:** Verified 2026-12-10: RQ: Bartholomew & Horowitz (1991), Journal of Personality and Social Psychology 61(2):226-244.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

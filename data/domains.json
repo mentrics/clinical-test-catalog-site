@@ -1,9 +1,9 @@
 [
  {
   "domain": "Anxiety",
-  "instruments": 14,
-  "a_tier": 12,
-  "b_tier": 2,
+  "instruments": 16,
+  "a_tier": 13,
+  "b_tier": 3,
   "c_tier": 0
  },
  {
@@ -22,8 +22,8 @@
  },
  {
   "domain": "Mood",
-  "instruments": 12,
-  "a_tier": 10,
+  "instruments": 13,
+  "a_tier": 11,
   "b_tier": 2,
   "c_tier": 0
  },
@@ -43,8 +43,8 @@
  },
  {
   "domain": "Substance",
-  "instruments": 9,
-  "a_tier": 8,
+  "instruments": 11,
+  "a_tier": 10,
   "b_tier": 1,
   "c_tier": 0
  },
@@ -57,16 +57,16 @@
  },
  {
   "domain": "Sleep",
-  "instruments": 8,
-  "a_tier": 4,
-  "b_tier": 4,
+  "instruments": 10,
+  "a_tier": 5,
+  "b_tier": 5,
   "c_tier": 0
  },
  {
   "domain": "Emotion Regulation",
-  "instruments": 7,
+  "instruments": 8,
   "a_tier": 5,
-  "b_tier": 2,
+  "b_tier": 3,
   "c_tier": 0
  },
  {
@@ -85,8 +85,8 @@
  },
  {
   "domain": "Interpersonal",
-  "instruments": 7,
-  "a_tier": 5,
+  "instruments": 8,
+  "a_tier": 6,
   "b_tier": 2,
   "c_tier": 0
  },
@@ -106,9 +106,9 @@
  },
  {
   "domain": "Sexuality",
-  "instruments": 6,
+  "instruments": 8,
   "a_tier": 4,
-  "b_tier": 2,
+  "b_tier": 4,
   "c_tier": 0
  },
  {
@@ -134,9 +134,9 @@
  },
  {
   "domain": "Social",
-  "instruments": 4,
+  "instruments": 5,
   "a_tier": 2,
-  "b_tier": 2,
+  "b_tier": 3,
   "c_tier": 0
  },
  {
@@ -155,50 +155,50 @@
  },
  {
   "domain": "Child/Adolescent",
-  "instruments": 4,
-  "a_tier": 4,
+  "instruments": 5,
+  "a_tier": 5,
   "b_tier": 0,
   "c_tier": 0
  },
  {
   "domain": "Behavioral Addiction",
-  "instruments": 3,
+  "instruments": 5,
   "a_tier": 2,
-  "b_tier": 1,
+  "b_tier": 3,
   "c_tier": 0
  },
  {
   "domain": "Repetitive Thinking",
-  "instruments": 3,
+  "instruments": 4,
   "a_tier": 2,
-  "b_tier": 1,
-  "c_tier": 0
- },
- {
-  "domain": "OCD",
-  "instruments": 3,
-  "a_tier": 3,
-  "b_tier": 0,
-  "c_tier": 0
- },
- {
-  "domain": "Coping",
-  "instruments": 3,
-  "a_tier": 3,
-  "b_tier": 0,
-  "c_tier": 0
- },
- {
-  "domain": "Psychosis/Bipolar",
-  "instruments": 3,
-  "a_tier": 1,
   "b_tier": 2,
   "c_tier": 0
  },
  {
-  "domain": "Suicide/Self-harm",
-  "instruments": 3,
+  "domain": "OCD",
+  "instruments": 6,
+  "a_tier": 3,
+  "b_tier": 3,
+  "c_tier": 0
+ },
+ {
+  "domain": "Coping",
+  "instruments": 4,
+  "a_tier": 3,
+  "b_tier": 1,
+  "c_tier": 0
+ },
+ {
+  "domain": "Psychosis/Bipolar",
+  "instruments": 4,
   "a_tier": 1,
+  "b_tier": 3,
+  "c_tier": 0
+ },
+ {
+  "domain": "Suicide/Self-harm",
+  "instruments": 5,
+  "a_tier": 3,
   "b_tier": 2,
   "c_tier": 0
  },
@@ -211,16 +211,16 @@
  },
  {
   "domain": "Work",
-  "instruments": 3,
-  "a_tier": 3,
+  "instruments": 4,
+  "a_tier": 4,
   "b_tier": 0,
   "c_tier": 0
  },
  {
   "domain": "Anger",
-  "instruments": 2,
+  "instruments": 3,
   "a_tier": 0,
-  "b_tier": 2,
+  "b_tier": 3,
   "c_tier": 0
  }
 ]

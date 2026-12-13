@@ -16,7 +16,7 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## How it's scored
 
-**Method:** sum. GMSEX: 5 items (bipolar adjectives: very good/very bad, very pleasant/very unpleasant, very positive/very negative, very satisfied/very unsatisfied, very worthless/very worthwhile — anchor pairs per official form). Sum 5-35 (higher = greater satisfaction). Validation (Lawrence & Byers 1995): alpha = .93; correlates strongly with relationship satisfaction. No clinical cutoffs.
+**Method:** sum. GMSEX: 5 bipolar items, each rated 1-7; sum 5-35 (higher = greater sexual satisfaction). Lawrance & Byers (1995) report alpha = .93; strongly correlated with relationship satisfaction. No clinical cutoffs.
 
 ## What the scores mean
 
@@ -24,14 +24,19 @@ There is **no official cutoff** — this instrument produces a continuous score 
 
 ## Usage & licensing
 
-**Free** — Freely available for research use with attribution (Lawrence & Byers 1995).
+**Free** — Freely available for research use with attribution (Lawrance & Byers 1995).
 
 ## Source
 
-Lawrence, K. A., & Byers, E. S. (1995). Sexual satisfaction in long-term heterosexual relationships: The interpersonal exchange model of sexual satisfaction. Personal Relationships, 2(4), 267-285. · [DOI](https://doi.org/10.1111/j.1475-6811.1995.tb00088.x)
+Lawrance, K., & Byers, E. S. (1995). Sexual satisfaction in long-term heterosexual relationships: The interpersonal exchange model of sexual satisfaction. Personal Relationships, 2(4), 267-285. · [DOI](https://doi.org/10.1111/j.1475-6811.1995.tb00092.x)
 
 
-Scoring rules from: Lawrence & Byers (1995); contemporary psychometric evaluation Byers (2005) Annual Review of Sex Research
+Scoring rules from: Lawrance & Byers (1995); Byers (2005) review
+
+
+> **Note:** Version confirmed: GMSEX 5-item version (Lawrance & Byers 1995). Note author spelling: Lawrance.
+
+> **Version:** Version resolved: GMSEX 5-item global measure (Lawrance & Byers 1995).
 
 ---
 

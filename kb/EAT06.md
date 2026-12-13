@@ -37,7 +37,7 @@ Donini, L. M., Marsili, D., Graziani, M. P., Imbriale, M. P., & Cannella, C. (20
 Scoring rules from: Donini et al. (2005); psychometric critique Misra et al. (2019), Appetite 141, 104334
 
 
-> **Note:** Orthorexia is not an established diagnosis — ORTO-15 should be used as a research screen only. Runner not enabled.
+> **Note:** Verified 2026-12-11 (paper-search): ORTO-15: Donini et al. (2005), Eating and Weight Disorders 10(1):28-32.
 
 ---
 

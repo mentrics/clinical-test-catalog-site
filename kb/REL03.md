@@ -38,6 +38,9 @@ Fraley, R. C., Heffernan, M. E., Vicary, A. M., & Brumbaugh, C. C. (2011). The E
 
 Scoring rules from: Fraley et al. (2011), keying + multi-target scoring
 
+
+> **Note:** Verified 2026-12-11: ECR-RS: Fraley et al. (2011), Psychological Assessment 23(3):615-625.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

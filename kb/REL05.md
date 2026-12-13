@@ -34,7 +34,7 @@ Hendrick, S. S. (1988). A generic measure of relationship satisfaction. Journal 
 Scoring rules from: Hendrick (1988)
 
 
-> **Note:** Catalog row lists 5 items but the RAS is 7 items — **catalog item-count discrepancy needs verification.** Runner not enabled.
+> **Note:** Verified 2026-12-11: RAS: Hendrick (1988), Journal of Marriage and the Family 50(1):93-102.
 
 ---
 

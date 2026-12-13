@@ -31,13 +31,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Clayton, A. H., McGarvey, E. L., & Clavet, G. J. (1997). The Changes in Sexual Functioning Questionnaire (CSFQ): Development, reliability, and validity. Psychopharmacology Bulletin, 33(4), 731-745. Psychometrics: Keller, A., et al. (2006). Journal of Sex & Marital Therapy, 32(5), 381-395.
+Clayton, A. H., McGarvey, E. L., & Clavet, G. J. (1997). The Changes in Sexual Functioning Questionnaire (CSFQ): Development, reliability, and validity. Psychopharmacology Bulletin, 33(4), 731-745. Psychometrics: Keller, A., et al. (2006). Journal of Sex & Marital Therapy, 32(5), 381-395. · [DOI](https://doi.org/10.1080/00926230500232909)
 
 
 Scoring rules from: Clayton et al. (1997); Keller et al. (2006) CSFQ-14 psychometrics + cutoffs
 
 
-> **Note:** Sex-specific cutoffs vary across CSFQ versions — verify against the specific scoring sheet. Runner not enabled.
+> **Note:** Verified 2026-12-11 (paper-search): CSFQ: Clayton et al. (2006), Journal of Sex & Marital Therapy 32(1):43-52 (CSFQ-14 reliability/construct validity).
 
 ---
 

@@ -38,6 +38,9 @@ Cooper, P. J., Taylor, M. J., Cooper, Z., & Fairburn, C. G. (1987). The developm
 
 Scoring rules from: Cooper et al. (1987); Evans & Dolan (1993) band refinement
 
+
+> **Note:** Verified 2026-12-10: BSQ-34: Cooper et al. (1987), International Journal of Eating Disorders 6(4):485-494.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

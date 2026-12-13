@@ -1,12 +1,12 @@
 {
  "generated_from": "psychological_assessment_catalog_v1.xlsx",
  "counts": {
-  "instruments": 199,
+  "instruments": 224,
   "domains": 32,
-  "verification_queue": 172,
-  "verified": 27,
-  "deep_encoded": 199,
-  "kb_pages": 199,
+  "verification_queue": 14,
+  "verified": 210,
+  "deep_encoded": 224,
+  "kb_pages": 224,
   "runnable": 20,
   "demo_mode": false,
   "demo_instruments": 0

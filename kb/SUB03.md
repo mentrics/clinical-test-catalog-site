@@ -39,6 +39,9 @@ Skinner, H. A. (1982). The Drug Abuse Screening Test. Addictive Behaviors, 7(4),
 
 Scoring rules from: Skinner (1982); Yudko et al. (2007) DAST-10 cutoffs
 
+
+> **Note:** Verified 2026-12-10: DAST: Skinner (1982), Addictive Behaviors 7(4):363-371.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

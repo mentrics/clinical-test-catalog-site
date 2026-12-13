@@ -44,6 +44,9 @@ Rosen, R. C., Riley, A., Wagner, G., Osterloh, I. H., Kirkpatrick, J., & Mishra,
 
 Scoring rules from: Rosen et al. (1997); Cappelleri et al. (1999) cutoffs
 
+
+> **Note:** Verified 2026-12-10: IIEF: Rosen et al. (1997), Urology 49(6):822-830.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

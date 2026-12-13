@@ -37,6 +37,9 @@ Gormally, J., Black, S., Daston, S., & Rardin, D. (1982). The assessment of bing
 
 Scoring rules from: Gormally et al. (1982), cutoff derivation
 
+
+> **Note:** Verified 2026-12-10: BES: Gormally et al. (1982), Addictive Behaviors 7(1):47-55.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

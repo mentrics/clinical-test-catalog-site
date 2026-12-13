@@ -35,6 +35,9 @@ Wechsler, D. (2008). Wechsler Adult Intelligence Scale — Fourth Edition (WAIS-
 
 Scoring rules from: WAIS-IV technical manual (Wechsler 2008), normative tables
 
+
+> **Note:** Verified 2026-12-11: WAIS-IV: DOI is the APA PsycTESTS registration (10.1037/t15169-000); the 2008 Pearson manual has no article DOI.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

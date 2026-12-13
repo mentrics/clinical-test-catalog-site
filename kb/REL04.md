@@ -43,6 +43,9 @@ Spanier, G. B. (1976). Measuring dyadic adjustment: New scales for assessing the
 
 Scoring rules from: Spanier (1976); Crane et al. (2000) cutoff refinement
 
+
+> **Note:** Verified 2026-12-10: DAS: Spanier (1976), Journal of Marriage and the Family 38(1):15-28.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

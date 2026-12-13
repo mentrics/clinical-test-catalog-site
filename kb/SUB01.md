@@ -38,6 +38,9 @@ Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., & Grant, M. 
 
 Scoring rules from: Saunders et al. (1993); Babor, T. F., et al. (2001). AUDIT: The Alcohol Use Disorders Identification Test — Guidelines for use in primary care (2nd ed.). WHO.
 
+
+> **Note:** Verified 2026-12-10: AUDIT: Saunders et al. (1993), Addiction 88(6):791-804.
+
 ---
 
 *This guide is for information only — it is not a substitute for professional assessment. Scores, especially on screening tools, never equal a diagnosis.*

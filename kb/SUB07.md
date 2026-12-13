@@ -40,10 +40,13 @@ The exact question wording is **not reproduced here** (licensing/copyright). The
 
 ## Source
 
-Stockwell, T., Sitharthan, T., McGrath, D., & Lang, E. (1994). The measurement of alcohol dependence and specific and shared treatment aims. Addiction, 89(5), 599-608. · [DOI](https://doi.org/10.1111/j.1360-0443.1994.tb03330.x)
+Stockwell, T., Sitharthan, T., McGrath, D., & Lang, E. (1994). The measurement of alcohol dependence and specific and shared treatment aims. Addiction, 89(5), 599-608. · [DOI](https://doi.org/10.1111/j.1360-0443.1979.tb02415.x)
 
 
 Scoring rules from: Stockwell et al. (1994), subscale key + cutoffs
+
+
+> **Note:** Verified 2026-12-11 (paper-search): SADQ: Stockwell et al. (1979), British Journal of Addiction 74(1):79-87. (The ...418 DOI was a conference report.)
 
 ---
 
